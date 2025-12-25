@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arman Cellulose</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tahoma', 'Arial', sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            direction: rtl;
+        }
+
+        .card-container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            padding: 50px 40px;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            width: 100%;
+            max-width: 450px;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .header-text {
+            font-size: 32px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .sub-text {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .contact-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-box {
+            background: #e8f4fd;
+            border: 2px solid #3d34a5;
+            border-radius: 15px;
+            padding: 20px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .contact-box:hover {
+            background: #d4ebfa;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(61, 52, 165, 0.2);
+        }
+
+        .phone-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #3d34a5;
+            direction: ltr;
+        }
+
+        .diamond {
+            color: #3d34a5;
+            font-size: 20px;
+            margin: 0 10px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .card-container {
+                padding: 35px 25px;
+            }
+
+            .logo {
+                max-width: 350px;
+            }
+
+            .header-text {
+                font-size: 24px;
+                margin-bottom: 10px;
+            }
+
+            .sub-text {
+                font-size: 16px;
+                margin-bottom: 25px;
+            }
+
+            .phone-number {
+                font-size: 28px;
+            }
+
+            .contact-box {
+                padding: 18px 25px;
+            }
+
+            .diamond {
+                font-size: 16px;
+            }
+        }
+
+        @media screen and (max-width: 400px) {
+            .card-container {
+                padding: 30px 20px;
+            }
+
+            .logo {
+                max-width: 300px;
+            }
+
+            .header-text {
+                font-size: 20px;
+                margin-bottom: 8px;
+            }
+
+            .sub-text {
+                font-size: 14px;
+                margin-bottom: 20px;
+            }
+
+            .phone-number {
+                font-size: 24px;
+            }
+
+            .contact-box {
+                padding: 16px 20px;
+            }
+        }
+
+        @media screen and (max-height: 700px) and (orientation: landscape) {
+            body {
+                padding: 10px;
+            }
+
+            .card-container {
+                padding: 25px 30px;
+            }
+
+            .logo {
+                max-width: 280px;
+            }
+
+            .logo-container {
+                margin-bottom: 20px;
+            }
+
+            .header-text {
+                font-size: 20px;
+                margin-bottom: 8px;
+            }
+
+            .sub-text {
+                font-size: 14px;
+                margin-bottom: 15px;
+            }
+
+            .contact-box {
+                padding: 12px 20px;
+            }
+
+            .phone-number {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="logo-container">
+            <div class="logo">
+                <img src="https://hantooshzadeh.ir/wp-content/uploads/2021/11/New-Logo-1024x260-1.png" alt="ARMAN Logo">
+            </div>
+        </div>
+        
+        <h1 class="header-text">شماره تماس کارشناسان فروش:</h1>
+        <p class="sub-text">برای تماس، روی شماره کلیک کنید</p>
+        
+        <div class="contact-section">
+            <a href="tel:09912980733" class="contact-box">
+                <span class="phone-number">۰۹۹۱۲۹۸۰۷۳۳</span>
+                <i class="fas fa-phone phone-icon" style="color: #3d34a5; padding-right: 0.5rem;"></i>
+            </a>
+            
+            <a href="tel:09912702955" class="contact-box">
+                <span class="phone-number">۰۹۹۱۲۷۰۲۹۵۵</span>
+                <i class="fas fa-phone phone-icon" style="color: #3d34a5; padding-right: 0.5rem;"></i>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
